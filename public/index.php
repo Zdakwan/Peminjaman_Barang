@@ -22,3 +22,5 @@ $app->handleRequest(Request::capture());
 
 
 print "aku duwe cafe";
+print "aku punya buku
+"
